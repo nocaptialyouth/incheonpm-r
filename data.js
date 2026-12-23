@@ -18,7 +18,8 @@ window.REHAB_DATA = [
         "phone": "032-899-9000",
         "sources": "http://www.rch.or.kr/ https://www.hira.or.kr/ https://www.nrc.go.kr/",
         "verification": "보건복지부/HIRA/국립재활원 확인",
-        "notes": "보건복지부와 인천광역시가 설립하고 대한적십자사가 수탁 운영하는 인천 최초의 권역재활병원. 첨단 로봇 및 수중재활 설비 보유."
+        "notes": "보건복지부와 인천광역시가 설립하고 대한적십자사가 수탁 운영하는 인천 최초의 권역재활병원. 첨단 로봇 및 수중재활 설비 보유.",
+        "category": "비회복기 병원"
     },
     {
         "id": "2",
@@ -39,7 +40,8 @@ window.REHAB_DATA = [
         "phone": "032-500-0114",
         "sources": "https://www.comwel.or.kr/incheon/ https://www.hira.or.kr/",
         "verification": "근로복지공단/HIRA 확인",
-        "notes": "근로복지공단 직영 대표 병원. 약 1,000평 규모의 대형 전문재활센터와 국내 최고 수준의 수중재활치료풀을 보유하여 산재 및 일반 재활에 최적화."
+        "notes": "근로복지공단 직영 대표 병원. 약 1,000평 규모의 대형 전문재활센터와 국내 최고 수준의 수중재활치료풀을 보유하여 산재 및 일반 재활에 최적화.",
+        "category": "비회복기 병원"
     },
     {
         "id": "3",
@@ -60,7 +62,8 @@ window.REHAB_DATA = [
         "phone": "032-430-3000",
         "sources": "http://www.mchhospital.co.kr/ https://www.hira.or.kr/",
         "verification": "보건복지부/HIRA/공단 확인",
-        "notes": "보건복지부 지정 제3기 회복기 재활의료기관(2026.03 ~ 2029.02). 6인의 재활의학과 전문의가 상주하며 간호간병통합서비스 병동 운영."
+        "notes": "보건복지부 지정 제3기 회복기 재활의료기관(2026.03 ~ 2029.02). 6인의 재활의학과 전문의가 상주하며 간호간병통합서비스 병동 운영.",
+        "category": "회복기 지정"
     },
     {
         "id": "4",
@@ -81,7 +84,8 @@ window.REHAB_DATA = [
         "phone": "032-456-1100",
         "sources": "http://www.braddom.co.kr/ https://www.hira.or.kr/",
         "verification": "보건복지부/HIRA/공단 확인",
-        "notes": "보건복지부 지정 제3기 회복기 재활의료기관. 뇌신경계 마비 환자 집중재활 프로그램 및 스마트 재활 기기 보유."
+        "notes": "보건복지부 지정 제3기 회복기 재활의료기관. 뇌신경계 마비 환자 집중재활 프로그램 및 스마트 재활 기기 보유.",
+        "category": "회복기 지정"
     },
     {
         "id": "5",
@@ -102,7 +106,8 @@ window.REHAB_DATA = [
         "phone": "032-552-3000",
         "sources": "http://www.xn--om3bn2foli5o.kr/ https://www.hira.or.kr/",
         "verification": "보건복지부/HIRA/공단 확인",
-        "notes": "보건복지부 지정 제3기 회복기 재활의료기관. 인천 유일의 대규모 어린이재활 전문 시스템 구축 및 통원 낮병동 운영."
+        "notes": "보건복지부 지정 제3기 회복기 재활의료기관. 인천 유일의 대규모 어린이재활 전문 시스템 구축 및 통원 낮병동 운영.",
+        "category": "회복기 지정"
     },
     {
         "id": "6",
@@ -123,7 +128,8 @@ window.REHAB_DATA = [
         "phone": "032-421-2200",
         "sources": "http://www.withme-medi.com/ https://www.hira.or.kr/",
         "verification": "HIRA 적정성평가 1등급 확인",
-        "notes": "5회 연속 HIRA 적정성평가 1등급 획득 요양병원. 로봇보행재활 치료기(워크봇) 등 첨단 재활 장비와 1:1 맞춤형 치료사 매핑."
+        "notes": "5회 연속 HIRA 적정성평가 1등급 획득 요양병원. 로봇보행재활 치료기(워크봇) 등 첨단 재활 장비와 1:1 맞춤형 치료사 매핑.",
+        "category": "요양병원"
     },
     {
         "id": "7",
@@ -144,7 +150,8 @@ window.REHAB_DATA = [
         "phone": "032-438-7575",
         "sources": "http://www.therodem.com/ https://www.hira.or.kr/",
         "verification": "HIRA 의료인력 1등급 확인",
-        "notes": "뇌신경계 중증 만성 질환 특화 요양병원. 환자 맞춤형 잔존 기능 유지를 위한 장기 재활 및 한방 치료 연계."
+        "notes": "뇌신경계 중증 만성 질환 특화 요양병원. 환자 맞춤형 잔존 기능 유지를 위한 장기 재활 및 한방 치료 연계.",
+        "category": "요양병원"
     },
     {
         "id": "8",
@@ -165,7 +172,8 @@ window.REHAB_DATA = [
         "phone": "032-220-7575",
         "sources": "http://www.xn--om3bn0iuzdksp71a.com/ https://www.hira.or.kr/",
         "verification": "HIRA 확인",
-        "notes": "1:1 중추신경계 발달재활치료 전문. 고성능 보행재활 로봇 도입으로 집중 보행 훈련 프로그램 강점."
+        "notes": "1:1 중추신경계 발달재활치료 전문. 고성능 보행재활 로봇 도입으로 집중 보행 훈련 프로그램 강점.",
+        "category": "비회복기 병원"
     },
     {
         "id": "9",
@@ -186,7 +194,8 @@ window.REHAB_DATA = [
         "phone": "032-581-7979",
         "sources": "http://www.cdhosp.com/ https://www.hira.or.kr/",
         "verification": "HIRA 확인/개별 점검",
-        "notes": "감염 환자(CRE, VRE)를 위한 넓은 격리 치료 공간과 전담 물리치료사를 배치하여 안전한 격리 재활 환경 제공."
+        "notes": "감염 환자(CRE, VRE)를 위한 넓은 격리 치료 공간과 전담 물리치료사를 배치하여 안전한 격리 재활 환경 제공.",
+        "category": "요양병원"
     },
     {
         "id": "10",
@@ -207,7 +216,8 @@ window.REHAB_DATA = [
         "phone": "032-441-1114",
         "sources": "http://naeunhospital.co.kr/ https://www.hira.or.kr/",
         "verification": "HIRA 확인",
-        "notes": "뇌신경계 집중재활센터 및 투석 클리닉 보유. 서구 소재 '나은병원' 종합병원과는 별개의 요양병원으로 확인 필요."
+        "notes": "뇌신경계 집중재활센터 및 투석 클리닉 보유. 서구 소재 '나은병원' 종합병원과는 별개의 요양병원으로 확인 필요.",
+        "category": "요양병원"
     },
     {
         "id": "11",
@@ -228,7 +238,8 @@ window.REHAB_DATA = [
         "phone": "032-463-2114",
         "sources": "http://www.hyominhospital.com/ https://www.hira.or.kr/",
         "verification": "HIRA 적정성평가 1등급 확인",
-        "notes": "쾌적한 서창2지구에 위치. 넓은 운동 치료 구역 및 한방 침구 진료를 아우르는 전인적 요양재활 시행."
+        "notes": "쾌적한 서창2지구에 위치. 넓은 운동 치료 구역 및 한방 침구 진료를 아우르는 전인적 요양재활 시행.",
+        "category": "요양병원"
     },
     {
         "id": "12",
@@ -249,7 +260,8 @@ window.REHAB_DATA = [
         "phone": "032-868-9988",
         "sources": "http://www.8689988.co.kr/ https://www.hira.or.kr/",
         "verification": "HIRA 확인",
-        "notes": "부평삼거리역 인근. 정형 및 신경 손상 후 단계적 1:1 관리를 수행하는 전문 물리치료사 배치."
+        "notes": "부평삼거리역 인근. 정형 및 신경 손상 후 단계적 1:1 관리를 수행하는 전문 물리치료사 배치.",
+        "category": "요양병원"
     },
     {
         "id": "13",
@@ -270,7 +282,8 @@ window.REHAB_DATA = [
         "phone": "1544-9008",
         "sources": "https://www.cmcism.or.kr/ https://www.hira.or.kr/",
         "verification": "HIRA 확인",
-        "notes": "대학병원 전문 의료진에 의한 고도화된 급성기 초기 재활치료. 급성기 경과 후 재활의료기관 연계 체계 작동."
+        "notes": "대학병원 전문 의료진에 의한 고도화된 급성기 초기 재활치료. 급성기 경과 후 재활의료기관 연계 체계 작동.",
+        "category": "비회복기 병원"
     },
     {
         "id": "14",
@@ -291,7 +304,8 @@ window.REHAB_DATA = [
         "phone": "032-890-2114",
         "sources": "https://www.inha.com/ https://www.hira.or.kr/",
         "verification": "HIRA 확인",
-        "notes": "정형·신경·소아 전문 세분화된 진료팀 운영. 고난도 중증 장애 환자에 대한 다학제 협진 및 1등급 의료 장비 구축."
+        "notes": "정형·신경·소아 전문 세분화된 진료팀 운영. 고난도 중증 장애 환자에 대한 다학제 협진 및 1등급 의료 장비 구축.",
+        "category": "비회복기 병원"
     },
     {
         "id": "15",
@@ -312,7 +326,8 @@ window.REHAB_DATA = [
         "phone": "1577-2299",
         "sources": "https://www.gilhospital.com/ https://www.hira.or.kr/",
         "verification": "HIRA 확인",
-        "notes": "권역응급 및 외상센터 연계형 급성기 집중 재활. 조기 침상 재활부터 로봇 훈련까지 다양한 연계 프로그램 가동."
+        "notes": "권역응급 및 외상센터 연계형 급성기 집중 재활. 조기 침상 재활부터 로봇 훈련까지 다양한 연계 프로그램 가동.",
+        "category": "비회복기 병원"
     },
     {
         "id": "16",
@@ -333,7 +348,8 @@ window.REHAB_DATA = [
         "phone": "032-427-0114",
         "sources": "http://www.saranghospital.com/ https://www.hira.or.kr/",
         "verification": "HIRA 확인",
-        "notes": "정형·신경 질환 맞춤형 종합 진단 후 1:1 맞춤형 치료사 배치. 단계별 운동 및 작업 치료실 구비."
+        "notes": "정형·신경 질환 맞춤형 종합 진단 후 1:1 맞춤형 치료사 배치. 단계별 운동 및 작업 치료실 구비.",
+        "category": "비회복기 병원"
     },
     {
         "id": "17",
@@ -354,7 +370,8 @@ window.REHAB_DATA = [
         "phone": "1899-2224",
         "sources": "http://www.himchangeneral.com/ https://www.hira.or.kr/",
         "verification": "HIRA 확인",
-        "notes": "정형 외과 및 관절 치료 특화 종합병원으로 수술 직후 정밀 운동 재활 프로그램 및 1:1 도수치료 연계 시스템 우수."
+        "notes": "정형 외과 및 관절 치료 특화 종합병원으로 수술 직후 정밀 운동 재활 프로그램 및 1:1 도수치료 연계 시스템 우수.",
+        "category": "비회복기 병원"
     },
     {
         "id": "18",
@@ -375,7 +392,8 @@ window.REHAB_DATA = [
         "phone": "1599-0900",
         "sources": "http://www.sejongh.co.kr/ https://www.hira.or.kr/",
         "verification": "HIRA 확인",
-        "notes": "뇌/척수 신경재활 뿐만 아니라, 국내 최고 수준의 심장 재활 치료실 및 호흡 재활 치료팀을 운영하여 복합 장애 극복 기여."
+        "notes": "뇌/척수 신경재활 뿐만 아니라, 국내 최고 수준의 심장 재활 치료실 및 호흡 재활 치료팀을 운영하여 복합 장애 극복 기여.",
+        "category": "비회복기 병원"
     },
     {
         "id": "19",
@@ -396,7 +414,8 @@ window.REHAB_DATA = [
         "phone": "032-724-7114",
         "sources": "http://www.seouldhc.co.kr/ https://www.hira.or.kr/",
         "verification": "HIRA 확인",
-        "notes": "뇌신경계 집중재활치료 솔루션 운영. 입원 초기부터 1:1 맞춤 치료사 배정을 통한 집중적인 회복 치료 제공."
+        "notes": "뇌신경계 집중재활치료 솔루션 운영. 입원 초기부터 1:1 맞춤 치료사 배정을 통한 집중적인 회복 치료 제공.",
+        "category": "요양병원"
     },
     {
         "id": "20",
@@ -417,7 +436,8 @@ window.REHAB_DATA = [
         "phone": "032-426-7575",
         "sources": "http://www.lionhospital.co.kr/ https://www.hira.or.kr/",
         "verification": "HIRA 확인",
-        "notes": "환자의 일상 조기 복귀를 돕는 운동 치료 및 작업 치료 세분화. 한방 침구 및 면역력 강화 병행 치료 시행."
+        "notes": "환자의 일상 조기 복귀를 돕는 운동 치료 및 작업 치료 세분화. 한방 침구 및 면역력 강화 병행 치료 시행.",
+        "category": "요양병원"
     },
     {
         "id": "21",
@@ -438,7 +458,8 @@ window.REHAB_DATA = [
         "phone": "032-719-7874",
         "sources": "http://newincheonhospital.com/ https://www.hira.or.kr/",
         "verification": "HIRA 확인",
-        "notes": "수술 후 신체 기능 회복과 통증 경감을 목표로 하는 집중 운동 치료실 운영 및 전문 치료 프로그램 진행."
+        "notes": "수술 후 신체 기능 회복과 통증 경감을 목표로 하는 집중 운동 치료실 운영 및 전문 치료 프로그램 진행.",
+        "category": "요양병원"
     },
     {
         "id": "22",
@@ -459,7 +480,8 @@ window.REHAB_DATA = [
         "phone": "032-220-1500",
         "sources": "http://www.cheongnabest.com/ https://www.hira.or.kr/",
         "verification": "HIRA 확인",
-        "notes": "재활의학과, 가정의학과, 한방과 전문의 협진 시스템 가동. 최신 물리/작업 치료기기 및 넓은 재활 훈련장 보유."
+        "notes": "재활의학과, 가정의학과, 한방과 전문의 협진 시스템 가동. 최신 물리/작업 치료기기 및 넓은 재활 훈련장 보유.",
+        "category": "요양병원"
     },
     {
         "id": "23",
@@ -480,6 +502,7 @@ window.REHAB_DATA = [
         "phone": "032-577-9777",
         "sources": "http://www.cjnh.co.kr/ https://www.hira.or.kr/",
         "verification": "HIRA 확인",
-        "notes": "신장내과 및 재활의학과 협진을 통하여 만성 투석 환자도 안심하고 전문적인 신체 운동 및 기능 훈련을 병행 가능."
+        "notes": "신장내과 및 재활의학과 협진을 통하여 만성 투석 환자도 안심하고 전문적인 신체 운동 및 기능 훈련을 병행 가능.",
+        "category": "요양병원"
     }
 ];
